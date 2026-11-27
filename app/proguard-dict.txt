@@ -1,0 +1,32 @@
+# 混淆字典：以"看起来像随机 Base64 残片"的字符片段命名，增加逆向阅读成本
+# 格式：每行一个词，R8 依序循环使用
+aB3xK9
+qZw7Vf
+Ln2Rd8
+Xk5Qp1
+Hj9Wt4
+Vm3Yb6
+Tf7Zc2
+Dp4Ns8
+Gq1Mx5
+Jr6Lk3
+Bs8Vn1
+Wq2Ym7
+Zx4Cd9
+Fk5Jt2
+Hn7Pb3
+Qm1Rv6
+Ld9Sf4
+Tk3Wg8
+Xb6Zy1
+Md2Jn5
+Ph7Qk4
+Rw3Lt9
+Sf8Xc1
+Vj5Bm2
+Yg1Zn6
+Cr4Ks7
+Dw9Qp3
+Fx2Hr5
+Gl6Mv8
+Jt1Nz4
